@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sample RevealJS Presentation</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css">
+    <link rel="stylesheet" href="dist/theme/black.css">
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="plugin/highlight/monokai.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Title Slide with Email -->
+            <section>
+                <h2>Sample RevealJS Presentation</h2>
+                <p>Created by Perplexity AI</p>
+                <p>Email: 23f2002365@ds.study.iitm.ac.in</p>
+                <aside class="notes">
+                    Welcome the audience. Mention that this presentation demonstrates RevealJS features. Transition to the next slide by explaining we'll cover key elements step by step.
+                </aside>
+            </section>
+
+            <!-- Slide Written in Markdown -->
+            <section data-markdown>
+                <textarea data-template>
+                    ### Markdown Slide Example
+
+                    This slide is written entirely in Markdown.
+
+                    - Bullet point 1
+                    - Bullet point 2
+                    - **Bold text** for emphasis
+
+                    RevealJS parses this automatically!
+                </textarea>
+                <aside class="notes">
+                    Explain that Markdown makes slides easy to write without raw HTML. Highlight the bullets as examples of simple formatting. Pause for questions before moving on.
+                </aside>
+            </section>
+
+            <!-- Slide with Animated Fragments -->
+            <section>
+                <h2>Animated Elements Using Fragments</h2>
+                <p>Watch these appear step by step:</p>
+                <ul>
+                    <li class="fragment">Step 1: Introduction</li>
+                    <li class="fragment">Step 2: Development</li>
+                    <li class="fragment fade-in-then-semi-out">Step 3: Highlight and fade</li>
+                    <li class="fragment highlight-blue">Step 4: Color highlight</li>
+                </ul>
+                <aside class="notes">
+                    Use fragments to build suspense. Click through each one slowly, explaining how they animate content reveal. This is great for pacing complex ideas.
+                </aside>
+            </section>
+
+            <!-- Slide with Code Sample and Syntax Highlighting -->
+            <section>
+                <h2>Code Sample with Syntax Highlighting</h2>
+                <p>A simple Python function:</p>
+                <pre><code data-trim data-noescape class="language-python">
+def greet(name):
+    """Greet a person by name."""
+    print(f"Hello, {name}!")
+    
+greet("World")  # Output: Hello, World!
+                </code></pre>
+                <aside class="notes">
+                    Point out the syntax highlighting (powered by highlight.js). Run through the code line by line if the audience is technical. Note that this is a basic example; adapt for your topic.
+                </aside>
+            </section>
+
+            <!-- Slide with Mathematical Equations -->
+            <section>
+                <h2>Mathematical Equations</h2>
+                <p>Example: Compound Interest Formula</p>
+                <p>\[ A = P \left(1 + \frac{r}{n}\right)^{nt} \]</p>
+                <p>Where:</p>
+                <ul>
+                    <li>\( A \): Final amount</li>
+                    <li>\( P \): Principal</li>
+                    <li>\( r \): Annual interest rate</li>
+                    <li>\( n \): Compounding frequency</li>
+                    <li>\( t \): Time in years</li>
+                </ul>
+                <aside class="notes">
+                    This uses MathJax for rendering LaTeX. Explain the formula in a financial context, e.g., "If you invest $1000 at 5% compounded annually for 10 years..." Calculate a quick example mentally to engage the audience.
+                </aside>
+            </section>
+
+            <!-- Closing Slide -->
+            <section>
+                <h2>Thank You!</h2>
+                <p>Contact: 23f2002365@ds.study.iitm.ac.in</p>
+                <aside class="notes">
+                    Summarize key takeaways. Open the floor for Q&A. Thank the audience and provide your email again for follow-ups.
+                </aside>
+            </section>
+        </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script>
+        // Initialize RevealJS with plugins
+        Reveal.initialize({
+            hash: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.MathJax3 ]
+        });
+    </script>
+</body>
+</html>
